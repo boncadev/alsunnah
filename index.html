@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pondok Pesantren Alsunnah</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7f6;
+    color:#333;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#006400;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+nav .logo{
+    color:#fff;
+    font-weight:700;
+    font-size:20px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#f4b400;
+}
+
+/* HERO */
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,100,0,0.7),rgba(0,100,0,0.7)),
+    url('https://images.unsplash.com/photo-1609599006353-e629aaabfeae') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+header p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:5px;
+    background:#f4b400;
+    color:#000;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#fff;
+    color:#006400;
+}
+
+/* SECTION */
+section{
+    padding:80px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#006400;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* STATS */
+.stats{
+    background:#006400;
+    color:white;
+    text-align:center;
+}
+
+.stats .grid div{
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* GALLERY */
+.gallery img{
+    width:100%;
+    border-radius:8px;
+}
+
+/* FORM */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+form input, form textarea{
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+form button{
+    background:#006400;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:#004d00;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:#bbb;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+    header h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Alsunnah</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#fasilitas">Fasilitas</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#pendaftaran">Pendaftaran</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header id="home">
+    <div>
+        <h1>Pondok Pesantren Alsunnah</h1>
+        <p>Mencetak Generasi Qur’ani, Berakhlak & Berprestasi Global</p>
+        <a href="#pendaftaran" class="btn">Daftar Sekarang</a>
+        <a href="#kontak" class="btn">Hubungi Kami</a>
+    </div>
+</header>
+
+<!-- TENTANG -->
+<section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Pesantren modern berbasis Tahfidz Al-Qur’an, pendidikan diniyah,
+        dan kurikulum nasional dengan sistem asrama 24 jam.
+    </p>
+</section>
+
+<!-- PROGRAM -->
+<section id="program">
+    <h2>Program Pendidikan</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>📖 Tahfidz 30 Juz</h3>
+            <p>Target hafalan 30 juz dengan metode talaqqi & muroja’ah.</p>
+        </div>
+        <div class="card">
+            <h3>🎓 MTs & MA</h3>
+            <p>Kurikulum nasional + pembinaan karakter Islami.</p>
+        </div>
+        <div class="card">
+            <h3>🌍 Bahasa Arab & Inggris</h3>
+            <p>Program percakapan aktif dan public speaking.</p>
+        </div>
+        <div class="card">
+            <h3>🏆 Ekstrakurikuler</h3>
+            <p>Olahraga, muhadharah, pramuka & kepemimpinan.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FASILITAS -->
+<section id="fasilitas">
+    <h2>Fasilitas</h2>
+    <div class="grid">
+        <div class="card">🕌 Masjid</div>
+        <div class="card">🏫 Ruang Multimedia</div>
+        <div class="card">📚 Perpustakaan</div>
+        <div class="card">🛏️ Asrama Nyaman</div>
+        <div class="card">⚽ Lapangan Olahraga</div>
+        <div class="card">🩺 Klinik</div>
+    </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri">
+    <h2>Galeri Kegiatan</h2>
+    <div class="grid gallery">
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+        <img src="https://images.unsplash.com/photo-1584697964154-8b5b4b1c8b3e">
+        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="grid">
+        <div>850+<br>Santri</div>
+        <div>75+<br>Guru</div>
+        <div>120+<br>Prestasi</div>
+        <div>95%<br>Lulus Kuliah</div>
+    </div>
+</section>
+
+<!-- PENDAFTARAN -->
+<section id="pendaftaran">
+    <h2>Form Pendaftaran</h2>
+    <form>
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="No. WhatsApp" required>
+        <textarea rows="4" placeholder="Pesan / Pertanyaan"></textarea>
+        <button type="submit">Kirim Pendaftaran</button>
+    </form>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p style="text-align:center;">
+        📍 Jl. Pendidikan No.123, Jawa Barat <br>
+        📞 08xx-xxxx-xxxx <br>
+        📧 info@nurulilmi.sch.id
+    </p>
+</section>
+
+<footer>
+    © 2026 Pondok Pesantren Alsunnah | All Rights Reserved
+</footer>
+
+</body>
+</html>
